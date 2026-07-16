@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "819567433784",
+    "project_id": "examenasistencia",
+    "storage_bucket": "examenasistencia.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:819567433784:android:bd876cb2d2658ed8c1eecd",
+        "android_client_info": {
+          "package_name": "com.edu.examenasistencia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTafKjWnko4DTLPGlk-f2Qq4KZNFtWIpI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

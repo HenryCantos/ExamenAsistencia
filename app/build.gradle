@@ -1,0 +1,52 @@
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.google.gms.google.services)
+}
+
+android {
+    namespace 'com.edu.examenasistencia'
+    compileSdk 36 // CORREGIDO: Cambiado a 36 para cumplir con los requisitos de las librerías
+
+    defaultConfig {
+        applicationId "com.edu.examenasistencia"
+        minSdk 24
+        targetSdk 36 // CORREGIDO: Cambiado a 36 para mantener la compatibilidad
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            optimization {
+                enable false
+            }
+        }
+    }
+
+    // ACTIVACIÓN DE VIEW BINDING
+    buildFeatures {
+        viewBinding = true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+
+dependencies {
+    implementation libs.activity.ktx
+    implementation libs.appcompat
+    implementation libs.constraintlayout
+    implementation libs.firebase.database
+
+    // DEPENDENCIA AGREGADA PARA EL EXAMEN (FIRESTORE)
+    implementation libs.firebase.firestore
+
+    implementation libs.material
+    testImplementation libs.junit
+    androidTestImplementation libs.espresso.core
+    androidTestImplementation libs.ext.junit
+}
